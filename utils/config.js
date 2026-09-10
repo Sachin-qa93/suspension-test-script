@@ -83,5 +83,16 @@ boamendmentreduceData: {
     endDate: '14/09/2026',
 },
 
+//Signupdata
+SignUpData:{
+orderId: 'HFS0017043',
+vrm:'Goat321',
+receiptFile: 'C:\\Users\\manis\\Downloads\\BayReceipt_HFS0016594.pdf',
+},
+//SignDownData 
+SigndownData:{
+orderId: 'HFS0017043',
+receiptFile: 'C:\\Users\\manis\\Downloads\\BayReceipt_HFS0016594.pdf',
 
+},
 };
