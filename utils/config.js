@@ -27,7 +27,7 @@ module.exports = {
          bayDescription: 'Test '
     },
     orderApproveData: {
-        suspensionId: 'HFS0016630',
+        suspensionId: 'HFS0018330',
         
     },
     //Mark as paid data 
@@ -95,4 +95,41 @@ orderId: 'HFS0017043',
 receiptFile: 'C:\\Users\\manis\\Downloads\\BayReceipt_HFS0016594.pdf',
 
 },
+
+
+//REFUND DATA 
+RefundData:{
+orderId: 'HFS0018104',
+
+
+},
+
+//Bulk print DATA 
+BulkPrintData:{
+orderId: 'HFS0018115',
+
+
+},
+//ORDER REJECT DATA 
+orderRejectData:{
+orderId: 'HFS0018068',
+
+
+},
+
+
+//ORDER Cancel DATA 
+orderCancelData:{
+orderId: 'HFS0018352',
+cancelDate: '28/09/2026',
+
+},
+
+//PRINT INVOICE DATA    // awaiting payment //Approved //Signup
+printInvoiceData:{
+orderId: 'HFS0018374',
+
+
+},
+
 };
