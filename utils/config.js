@@ -2,7 +2,7 @@ module.exports = {
 
     BO: {
 
-        url: 'https://suspensions.lbhf.gov.uk/bo/control/home',
+        url: 'https://hammersmith-uat-suspensions.farthestgate.co.uk/bo/control/login',
 
         username: 'fgladmin',
 
@@ -11,28 +11,28 @@ module.exports = {
 
     FO: {
 
-        url: 'https://suspensions.lbhf.gov.uk/control/home',
+        url: 'https://hammersmith-uat-suspensions.farthestgate.co.uk/control/main',
 
         username: 'sc9542902@gmail.com',
 
-        password: 'Pass@123'
+        password: 'Harish@123'
     },
     //Fo order creation data 
     FOOrderData: {
         suspensionReason: 'Access',
-        startDate: '26/09/2026',
-        endDate: '26/09/2026',
+        startDate: '15/12/2026',
+        endDate: '15/12/2026',
         searchAddress: 'chalkhill road',
          paymentMethod: 'Pay by debit/credit card',
          bayDescription: 'Test '
     },
     orderApproveData: {
-        suspensionId: 'HFS0018330',
+        suspensionId: 'HFS002286A',
         
     },
     //Mark as paid data 
   MarkasPaidData: {
-    orderId: 'HFS0016732',
+    orderId: 'HFS0022826',
     paymentType: 'Pay by debit/credit card',
         paymentRef: 'test 123',
   },
@@ -41,8 +41,8 @@ module.exports = {
         customerName: 'Sachin.rathi',
         suspensionReason: 'Access',
         permitNumber: 'test123',
-        startDate: '14/09/2026',
-        endDate: '14/09/2026',
+        startDate: '07/12/2026',
+        endDate: '07/12/2026',
         searchAddress: 'chalkhill road',
         descriptionText: 'Supercop123',
     },
@@ -62,36 +62,36 @@ module.exports = {
     },
     //FOAmendment data
     foamendmentextendData: {
-    suspensionId: 'HFS0016776',
-    endDate: '16/09/2026',
+    suspensionId: 'HFS0022859',
+    endDate: '18/12/2026',
     paymentMethod: 'Pay by debit/credit card',
 },
 
 foamendmentreduceData: {
-    suspensionId: 'HFS0016776',
-    endDate: '15/09/2026',
+    suspensionId: 'HFS0022870',
+    endDate: '17/12/2026',
 },
 
 // BOAmendment data
 boamendmentextendData: {
-    orderId: 'HFS0016787',
-    endDate: '16/09/2026',
+    orderId: 'HFS0022881',
+    endDate: '19/12/2026',
 },
 
 boamendmentreduceData: {
-    orderId: 'HFS0016754',
-    endDate: '14/09/2026',
+    orderId: 'HFS0022881',
+    endDate: '18/12/2026',
 },
 
 //Signupdata
 SignUpData:{
-orderId: 'HFS0017043',
+orderId: 'HFS0022826',
 vrm:'Goat321',
 receiptFile: 'C:\\Users\\manis\\Downloads\\BayReceipt_HFS0016594.pdf',
 },
 //SignDownData 
 SigndownData:{
-orderId: 'HFS0017043',
+orderId: 'HFS0022826',
 receiptFile: 'C:\\Users\\manis\\Downloads\\BayReceipt_HFS0016594.pdf',
 
 },
@@ -106,7 +106,7 @@ orderId: 'HFS0018104',
 
 //Bulk print DATA 
 BulkPrintData:{
-orderId: 'HFS0018115',
+orderId: 'HFS0024355',
 
 
 },
@@ -120,8 +120,8 @@ orderId: 'HFS0018068',
 
 //ORDER Cancel DATA 
 orderCancelData:{
-orderId: 'HFS0018352',
-cancelDate: '28/09/2026',
+orderId: 'HFS0022881',
+cancelDate: '10/12/2026',
 
 },
 
@@ -131,5 +131,24 @@ orderId: 'HFS0018374',
 
 
 },
+//ApproveRenewalData
+ApproverenewalData:{
+suspensionId: 'HFS0022881',
 
+},
+//RejectRenewalData
+RejectrenewalData:{
+suspensionId: 'HFS0021969',
+reasonForRejection:'Not authorised',
+},
+//ApproveAmendmentData
+ApproveAmendmentData:{
+suspensionId: 'HFS0022870',
+
+},
+//RejectAmendmentData
+RejectamendmentData:{
+suspensionId: 'HFS0022316',
+reasonForRejection: 'not authorised'
+},
 };

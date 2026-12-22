@@ -55,12 +55,12 @@ class FOOrderPage {
     await expect(calendar).toBeVisible();
 
     // Extract day from start date
-    const startDay = user.startDate.split('/')[0];
+   const startDay = String(Number(user.startDate.split('/')[0]));
 
-    await calendar
+await calendar
     .locator('td.day:not(.old):not(.new):not(.disabled)')
-    .filter({ hasText: startDay })
-    .click();
+    .getByText(startDay, { exact: true })
+    .click({ timeout: 10000 });
 
     // End Date
     await this.page.locator(this.endDate).fill(user.endDate);

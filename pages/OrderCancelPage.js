@@ -13,6 +13,7 @@ class OrderCancelPage {
         this.confirmBtn1 = page.locator('//button[@id="scheduleCancel"]');
         this.confirmBtn2 = page.locator('//button[@data-bb-handler="confirm"]');
         this.okBtn = page.locator('//button[@data-bb-handler="confirm"]');
+        this.orderReferenceLink = page.locator('(//a[@href="javascript:void(0);"])[2]');
     }
 
 
@@ -27,9 +28,10 @@ class OrderCancelPage {
        await this.searchButton.fill(user.orderId);
        await this.page.waitForTimeout(3000);
        await this.OrderId.click();
+      await this.page.waitForTimeout(2000);
        await this.cancelBtn.click({state: 'visible',timeout:3000});
         await this.CancelDate.fill(user.cancelDate);
-       await this.page.waitForTimeout(2000);
+       await this.page.waitForTimeout(5000);
        await this.confirmBtn1.click();
        await this.confirmBtn2.click({state: 'visible',timeout:3000});
        await this.okBtn.click({state: 'visible',timeout:3000});
@@ -40,7 +42,10 @@ class OrderCancelPage {
 
 
     }
-
+ async getOrderReference() {
+        await expect(this.orderReferenceLink).toBeVisible();
+        return (await this.orderReferenceLink.textContent()).trim();
+    }
 }
 
 module.exports = OrderCancelPage ;

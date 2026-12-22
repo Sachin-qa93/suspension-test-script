@@ -51,4 +51,6 @@ test(' Order Cancel Flow', async () => {
     );
     console.log('Successfully order cancelled  ');
     //await page.pause();
+    const orderRef = await cancelPage.getOrderReference();
+    console.log('✅  order Reference:', orderRef);
 });

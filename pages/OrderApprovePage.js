@@ -10,6 +10,7 @@ class OrderApprovePage {
         this.OrderId = page.locator('//a[@target="_self"]');
       this.approveButton = page.locator('//button[@id="approve_sus"]');
       this.approveConfirmButton = page.locator('//button[@id="approveSus"]');
+       this.orderReferenceLink = page.locator('(//a[@href="javascript:void(0);"])[2]');
     }
 
 
@@ -25,6 +26,7 @@ class OrderApprovePage {
        await this.page.waitForTimeout(3000);
        await this.OrderId.click();
        await expect(this.approveButton).toBeVisible({timeout: 10000}); 
+       await this.page.waitForTimeout(3000);
        await this.approveButton.click();
        await expect(this.approveConfirmButton).toBeVisible({timeout: 10000});
        await this.approveConfirmButton.click();
@@ -33,7 +35,10 @@ class OrderApprovePage {
 
 
     }
-
+async getOrderReference() {
+        await expect(this.orderReferenceLink).toBeVisible();
+        return (await this.orderReferenceLink.textContent()).trim();
+    }
 }
 
 module.exports = OrderApprovePage;

@@ -18,21 +18,6 @@ class BoAmendmentPage {
         this.checkboxBtn = page.locator('//input[@id="termsAndCondition"]');
         this.proceedBtn = page.locator('//button[@class="form__button proceed mr-3"]');
         
-
-    
-        //common Locators
-       
-
-        // ==========================
-        // Date Extend Locators
-        // ==========================
-
-        
-
-        // ==========================
-        // Date Reduce Locators
-        // ==========================
-
         
     }
 

@@ -7,7 +7,7 @@ class FoAmendmentPage {
         this.page = page;
         this.searchorderId = page.locator('//input[@type="search"]');
         this.selforderId = page.locator('//a[@target="_self"]');
-        this.changeBtn = page.locator('//div[@class="btn btn-outline-info btn-block btn-sm editOtherDetailsBtn"]');
+        this.changeBtn = page.locator('(//div[@class="btn btn-outline-info btn-block btn-sm editOtherDetailsBtn"])[1]');
         this.endBtn = page.locator('//input[@data-target="#endDate"]');
         this.confirmBtn1 = page.locator('//button[@class="btn btn-outline-info cofirmAdditionalBayBtn"]');
         this.confirmBtn2 = page.locator('//button[@data-bb-handler="confirm"]');
@@ -23,18 +23,6 @@ class FoAmendmentPage {
         this.processButton = page.locator('//button[@id="process"]');
          this.authenticateBtn = page.frameLocator('#acsframe').getByRole('button', { name: 'Authenticate' });
     
-        //common Locators
-       
-
-        // ==========================
-        // Date Extend Locators
-        // ==========================
-
-        
-
-        // ==========================
-        // Date Reduce Locators
-        // ==========================
 
         
     }

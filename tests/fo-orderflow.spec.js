@@ -8,7 +8,7 @@ const config = require('../utils/config');
 
 test('Create FO Order Flow', async () => {
 
-    test.setTimeout(0);
+   test.setTimeout(0);
 
     const browser = await chromium.launch({
 

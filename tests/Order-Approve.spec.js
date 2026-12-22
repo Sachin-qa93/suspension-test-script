@@ -51,4 +51,6 @@ test(' Approve Flow', async () => {
     );
     console.log('Successfully Approved');
     //await page.pause();
+     const orderRef = await approvePage.getOrderReference();
+    console.log('✅  order Reference:', orderRef);
 });
